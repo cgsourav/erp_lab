@@ -1,0 +1,145 @@
+{
+ "actions": [],
+ "autoname": "hash",
+ "creation": "2026-04-04 00:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "lab_task",
+  "trainee",
+  "column_break_1",
+  "status",
+  "score",
+  "section_work",
+  "solution_summary",
+  "solution_notes",
+  "implementation_stack",
+  "artifact_reference",
+  "section_review",
+  "checker_output",
+  "trainer_feedback",
+  "reviewed_by",
+  "reviewed_on"
+ ],
+ "fields": [
+  {
+   "fieldname": "lab_task",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Lab Task",
+   "options": "Lab Task",
+   "reqd": 1
+  },
+  {
+   "fieldname": "trainee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Trainee",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Draft",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Draft\nSubmitted\nPassed\nFailed\nNeeds Review",
+   "reqd": 1
+  },
+  {
+   "fieldname": "score",
+   "fieldtype": "Percent",
+   "label": "Score",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_work",
+   "fieldtype": "Section Break",
+   "label": "Your work"
+  },
+  {
+   "fieldname": "solution_summary",
+   "fieldtype": "Small Text",
+   "label": "Solution summary"
+  },
+  {
+   "fieldname": "solution_notes",
+   "fieldtype": "Long Text",
+   "label": "Solution notes"
+  },
+  {
+   "description": "Paste Python, client script, or Jinja snippets when the task requires code artifacts.",
+   "fieldname": "implementation_stack",
+   "fieldtype": "Long Text",
+   "label": "Python / JS / Jinja snippets"
+  },
+  {
+   "fieldname": "artifact_reference",
+   "fieldtype": "Small Text",
+   "label": "Artifact (branch, PR URL, patch path)"
+  },
+  {
+   "fieldname": "section_review",
+   "fieldtype": "Section Break",
+   "label": "Automated / trainer review"
+  },
+  {
+   "fieldname": "checker_output",
+   "fieldtype": "Long Text",
+   "label": "Checker output",
+   "read_only": 1
+  },
+  {
+   "description": "Visible to trainees; set by trainers via desk or trainer actions.",
+   "fieldname": "trainer_feedback",
+   "fieldtype": "Small Text",
+   "label": "Trainer feedback"
+  },
+  {
+   "fieldname": "reviewed_by",
+   "fieldtype": "Link",
+   "label": "Reviewed by",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reviewed_on",
+   "fieldtype": "Datetime",
+   "label": "Reviewed on",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-05 22:09:08.813083",
+ "modified_by": "Administrator",
+ "module": "Erp Lab",
+ "name": "Lab Submission",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

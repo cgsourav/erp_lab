@@ -1,0 +1,261 @@
+/* Copyright (c) 2026, Unicom and contributors — MIT */
+
+.erp-lab-lesson {
+	max-width: 52rem;
+	margin: 0 auto;
+	padding: 0 0.75rem 2rem;
+}
+
+.erp-lab-lesson__resource-embed {
+	max-width: 100%;
+}
+
+.erp-lab-lesson__resource-embed iframe {
+	max-width: 100%;
+	border: 0;
+}
+
+.erp-lab-lesson__loading {
+	margin-top: 1rem;
+}
+
+.erp-lab-lesson__nav {
+	margin-bottom: 1rem;
+	font-size: 0.9rem;
+}
+
+.erp-lab-lesson__nav a {
+	text-decoration: underline;
+}
+
+.erp-lab-lesson__nav a:focus-visible {
+	outline: 2px solid var(--primary, #2490ef);
+	outline-offset: 2px;
+}
+
+.erp-lab-lesson__toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.75rem;
+	margin-bottom: 1.25rem;
+}
+
+.erp-lab-lesson__toolbar label {
+	margin: 0;
+	font-size: 0.9rem;
+	cursor: pointer;
+}
+
+.erp-lab-lesson h1 {
+	font-size: 1.65rem;
+	margin-bottom: 0.35rem;
+}
+
+.erp-lab-lesson__meta {
+	color: var(--text-muted, #6c757d);
+	font-size: 0.95rem;
+	margin-bottom: 1.25rem;
+}
+
+.erp-lab-lesson__section {
+	margin-bottom: 1.75rem;
+}
+
+.erp-lab-lesson__section h2 {
+	font-size: 1.15rem;
+	margin-bottom: 0.5rem;
+}
+
+.erp-lab-lesson__context {
+	border: 1px solid var(--border-color, #dee2e6);
+	border-radius: 6px;
+	padding: 1rem 1.1rem;
+	margin-bottom: 1.25rem;
+	background: var(--fg-color, #fff);
+}
+
+.erp-lab-lesson__context--track {
+	border-left: 4px solid var(--primary, #2490ef);
+}
+
+.erp-lab-lesson__context--scenario {
+	border-left: 4px solid var(--gray-600, #6c757d);
+}
+
+.erp-lab-lesson__context h2 {
+	font-size: 1.2rem;
+	margin-top: 0;
+	margin-bottom: 0.65rem;
+}
+
+.erp-lab-lesson__context-sub {
+	font-size: 0.95rem;
+	font-weight: 600;
+	margin: 0.85rem 0 0.35rem;
+}
+
+.erp-lab-lesson__task-heading {
+	font-size: 1.25rem;
+	margin: 1.5rem 0 0.75rem;
+	padding-bottom: 0.35rem;
+	border-bottom: 1px solid var(--border-color, #dee2e6);
+}
+
+.erp-lab-lesson__industrial {
+	margin-top: 0.75rem;
+	border: 1px dashed var(--border-color, #dee2e6);
+	border-radius: 4px;
+	padding: 0.35rem 0.65rem;
+}
+
+.erp-lab-lesson__industrial summary {
+	cursor: pointer;
+	font-weight: 500;
+}
+
+.erp-lab-lesson__industrial-block h4 {
+	font-size: 0.9rem;
+	margin: 0.65rem 0 0.25rem;
+}
+
+.erp-lab-lesson__md {
+	line-height: 1.55;
+}
+
+/* Frappe website themes often reset link styling; keep lesson links obvious and clickable */
+.erp-lab-lesson__md a,
+.erp-lab-lesson__nav a,
+.erp-lab-lesson__prereq a,
+.erp-lab-lesson__resources a,
+.erp-lab-lesson__hint a {
+	color: var(--primary, #2490ef);
+	text-decoration: underline;
+	cursor: pointer;
+	pointer-events: auto;
+}
+
+.erp-lab-lesson__md a:hover,
+.erp-lab-lesson__nav a:hover,
+.erp-lab-lesson__prereq a:hover,
+.erp-lab-lesson__resources a:hover {
+	text-decoration: underline;
+}
+
+/* Desk shortcut buttons: keep .btn look; still ensure hits register */
+.erp-lab-lesson__desk a {
+	cursor: pointer;
+	pointer-events: auto;
+}
+
+.erp-lab-lesson {
+	position: relative;
+	z-index: 1;
+}
+
+.erp-lab-lesson__md pre {
+	overflow-x: auto;
+	padding: 0.75rem;
+	background: var(--control-bg, #f8f9fa);
+	border-radius: 4px;
+}
+
+.erp-lab-lesson__prereq {
+	padding: 0.75rem 1rem;
+	background: var(--alert-bg, #fff8e1);
+	border-radius: 4px;
+	margin-bottom: 1rem;
+}
+
+.erp-lab-lesson__prereq ul {
+	margin: 0.35rem 0 0;
+	padding-left: 1.25rem;
+}
+
+.erp-lab-lesson__desk {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin-bottom: 1.5rem;
+}
+
+.erp-lab-lesson__desk a.btn {
+	text-decoration: none;
+}
+
+.erp-lab-lesson__desk a.btn:focus-visible {
+	outline: 2px solid var(--primary, #2490ef);
+	outline-offset: 2px;
+}
+
+.erp-lab-lesson__resources details {
+	margin-bottom: 0.5rem;
+	border: 1px solid var(--border-color, #dee2e6);
+	border-radius: 4px;
+	padding: 0.35rem 0.65rem;
+}
+
+.erp-lab-lesson__resources summary {
+	cursor: pointer;
+	font-weight: 500;
+}
+
+.erp-lab-lesson__resources summary:focus-visible {
+	outline: 2px solid var(--primary, #2490ef);
+	outline-offset: 2px;
+}
+
+.erp-lab-lesson__work {
+	border: 1px solid var(--border-color, #dee2e6);
+	border-radius: 6px;
+	padding: 1rem 1.1rem;
+	background: var(--fg-color, #fff);
+}
+
+.erp-lab-lesson__work h2 {
+	margin-top: 0;
+}
+
+.erp-lab-lesson__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin-top: 1rem;
+}
+
+.erp-lab-lesson__actions .btn:focus-visible {
+	outline: 2px solid var(--primary, #2490ef);
+	outline-offset: 2px;
+}
+
+.erp-lab-lesson__checker {
+	margin-top: 1rem;
+	padding: 0.75rem;
+	background: var(--control-bg, #f8f9fa);
+	border-radius: 4px;
+	white-space: pre-wrap;
+	word-break: break-word;
+	font-size: 0.88rem;
+	max-height: 20rem;
+	overflow: auto;
+}
+
+.erp-lab-lesson__hint {
+	font-size: 0.9rem;
+	color: var(--text-muted, #6c757d);
+	margin-top: 0.75rem;
+}
+
+@media (max-width: 576px) {
+	.erp-lab-lesson h1 {
+		font-size: 1.35rem;
+	}
+
+	.erp-lab-lesson__actions {
+		flex-direction: column;
+	}
+
+	.erp-lab-lesson__actions .btn {
+		width: 100%;
+	}
+}

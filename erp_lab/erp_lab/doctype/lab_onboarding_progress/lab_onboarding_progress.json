@@ -1,0 +1,88 @@
+{
+ "actions": [],
+ "autoname": "hash",
+ "creation": "2026-04-06 00:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "user",
+  "visited_training_hub",
+  "visited_training_hub_on",
+  "passed_lab001",
+  "passed_lab001_on"
+ ],
+ "fields": [
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "User",
+   "options": "User",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "visited_training_hub",
+   "fieldtype": "Check",
+   "label": "Visited Training Hub"
+  },
+  {
+   "fieldname": "visited_training_hub_on",
+   "fieldtype": "Datetime",
+   "label": "Visited Training Hub on",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "passed_lab001",
+   "fieldtype": "Check",
+   "label": "Passed LAB-001"
+  },
+  {
+   "fieldname": "passed_lab001_on",
+   "fieldtype": "Datetime",
+   "label": "Passed LAB-001 on",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "links": [],
+ "modified": "2026-04-05 22:08:55.209965",
+ "modified_by": "Administrator",
+ "module": "Erp Lab",
+ "name": "Lab Onboarding Progress",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 0,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Lab Admin",
+   "share": 0,
+   "write": 0
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

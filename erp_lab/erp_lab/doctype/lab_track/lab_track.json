@@ -1,0 +1,110 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:track_code",
+ "creation": "2026-04-04 00:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "track_code",
+  "title",
+  "column_break_1",
+  "is_active",
+  "sort_order",
+  "section_description",
+  "description",
+  "section_curriculum",
+  "curator_playbook",
+  "canonical_links"
+ ],
+ "fields": [
+  {
+   "fieldname": "track_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Track Code",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Title",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active"
+  },
+  {
+   "default": "0",
+   "fieldname": "sort_order",
+   "fieldtype": "Int",
+   "label": "Sort Order"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_description",
+   "fieldtype": "Section Break",
+   "label": "Description"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text Editor",
+   "label": "Description"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_curriculum",
+   "fieldtype": "Section Break",
+   "label": "Curriculum & depth"
+  },
+  {
+   "description": "How trainers run this track: pacing, live demos, expected artifacts.",
+   "fieldname": "curator_playbook",
+   "fieldtype": "Long Text",
+   "label": "Curator playbook (Markdown)"
+  },
+  {
+   "description": "One URL per line \u2014 official docs, glossaries, module home pages.",
+   "fieldname": "canonical_links",
+   "fieldtype": "Long Text",
+   "label": "Canonical links"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-05 22:09:33.854068",
+ "modified_by": "Administrator",
+ "module": "Erp Lab",
+ "name": "Lab Track",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "sort_order",
+ "sort_order": "ASC",
+ "states": [],
+ "track_changes": 1
+}

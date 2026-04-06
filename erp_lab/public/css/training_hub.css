@@ -1,0 +1,246 @@
+/* ERP Lab Training Hub (website) */
+
+.erp-lab-training,
+.erp-lab-track-overview {
+	max-width: 960px;
+}
+
+.erp-lab-track-overview {
+	margin: 0 auto;
+	padding: 0 0.75rem 2rem;
+}
+
+.erp-lab-training__track-overview {
+	display: inline-block;
+	margin-top: 0.35rem;
+	font-size: 0.85rem;
+	font-weight: normal;
+}
+
+.erp-lab-training__loading {
+	display: flex;
+	align-items: center;
+	gap: 0.65rem;
+	margin: 0.75rem 0;
+	color: var(--text-muted, #6c757d);
+	font-size: 0.95rem;
+}
+
+.erp-lab-training__loading::before {
+	content: "";
+	width: 1.1rem;
+	height: 1.1rem;
+	border: 2px solid var(--border-color, #dee2e6);
+	border-top-color: var(--primary, #2490ef);
+	border-radius: 50%;
+	animation: erp-lab-training-spin 0.7s linear infinite;
+	flex-shrink: 0;
+}
+
+@keyframes erp-lab-training-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+.erp-lab-training__error {
+	margin: 0.75rem 0;
+	padding: 0.75rem 1rem;
+	border: 1px solid var(--border-color, #fecaca);
+	border-radius: 6px;
+	background: var(--alert-bg, #fef2f2);
+	color: var(--text-color, #212529);
+}
+
+.erp-lab-training__error .btn {
+	margin-top: 0.5rem;
+}
+
+.erp-lab-training__intro {
+	margin-bottom: 1.5rem;
+}
+
+.erp-lab-training__cta {
+	margin-bottom: 1.5rem;
+}
+
+.erp-lab-training__cta .btn-primary {
+	margin-right: 0.5rem;
+	margin-bottom: 0.5rem;
+}
+
+.erp-lab-training__summary {
+	font-size: 1rem;
+	margin-bottom: 0.5rem;
+}
+
+.erp-lab-training__how {
+	font-size: 0.9rem;
+	color: var(--text-muted, #6c757d);
+	margin-bottom: 2rem;
+	max-width: 42em;
+}
+
+.erp-lab-training__coach {
+	margin-bottom: 1.5rem;
+}
+
+.erp-lab-training__onboarding {
+	border: 1px solid var(--border-color, #dee2e6);
+}
+
+.erp-lab-training__search input {
+	max-width: 28rem;
+}
+
+.erp-lab-training__track {
+	border: 1px solid var(--border-color, #dee2e6);
+	border-radius: 6px;
+	margin-bottom: 1rem;
+	overflow: hidden;
+	background: var(--fg-color, #fff);
+}
+
+.erp-lab-training__track-head {
+	width: 100%;
+	text-align: left;
+	padding: 1rem 1.25rem;
+	background: transparent;
+	border: none;
+	cursor: pointer;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 0.5rem;
+}
+
+.erp-lab-training__track-head:hover {
+	background: var(--control-bg, #f8f9fa);
+}
+
+.erp-lab-training__track-head:focus {
+	outline: 2px solid var(--primary, #2490ef);
+	outline-offset: 2px;
+}
+
+.erp-lab-training__track-title {
+	font-size: 1.1rem;
+	font-weight: 600;
+	margin: 0;
+}
+
+.erp-lab-training__track-meta {
+	font-size: 0.875rem;
+	color: var(--text-muted, #6c757d);
+}
+
+.erp-lab-training__track-body {
+	padding: 0 1.25rem 1rem;
+	border-top: 1px solid var(--border-color, #dee2e6);
+}
+
+.erp-lab-training__track-desc {
+	font-size: 0.9rem;
+	margin: 0.75rem 0 1rem;
+	color: var(--text-color, #212529);
+}
+
+.erp-lab-training__section {
+	margin-top: 1rem;
+}
+
+.erp-lab-training__section-title {
+	font-size: 0.95rem;
+	font-weight: 600;
+	margin: 0 0 0.5rem;
+}
+
+.erp-lab-training__task {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	gap: 0.5rem 1rem;
+	padding: 0.65rem 0;
+	border-bottom: 1px solid var(--border-color, #e9ecef);
+}
+
+.erp-lab-training__task:last-child {
+	border-bottom: none;
+}
+
+.erp-lab-training__task-main {
+	flex: 1 1 200px;
+	min-width: 0;
+}
+
+.erp-lab-training__task-code {
+	font-family: ui-monospace, monospace;
+	font-size: 0.8rem;
+	color: var(--text-muted, #6c757d);
+}
+
+.erp-lab-training__task-title {
+	font-weight: 500;
+	margin: 0.15rem 0 0;
+}
+
+.erp-lab-training__prereq {
+	font-size: 0.8rem;
+	color: var(--text-muted, #6c757d);
+	margin-top: 0.25rem;
+}
+
+.erp-lab-training__badge {
+	display: inline-block;
+	font-size: 0.75rem;
+	font-weight: 600;
+	padding: 0.2rem 0.5rem;
+	border-radius: 4px;
+	text-transform: capitalize;
+}
+
+.erp-lab-training__badge--passed {
+	background: #d1fae5;
+	color: #065f46;
+}
+
+.erp-lab-training__badge--progress {
+	background: #ffedd5;
+	color: #9a3412;
+}
+
+.erp-lab-training__badge--open {
+	background: #e5e7eb;
+	color: #374151;
+}
+
+.erp-lab-training__task-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.35rem;
+}
+
+.erp-lab-training__task-actions a {
+	font-size: 0.875rem;
+}
+
+.erp-lab-training__resources {
+	margin-top: 0.35rem;
+	font-size: 0.8rem;
+}
+
+.erp-lab-training__resources summary {
+	cursor: pointer;
+	color: var(--primary, #2490ef);
+}
+
+.erp-lab-training__resources ul {
+	margin: 0.35rem 0 0 1.1rem;
+	padding: 0;
+}
+
+.erp-lab-training__empty {
+	color: var(--text-muted, #6c757d);
+}

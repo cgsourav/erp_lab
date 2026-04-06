@@ -1,0 +1,28 @@
+{% extends "templates/web.html" %}
+
+{% block title %}{{ title }}{% endblock %}
+
+{% block base_scripts %}
+<script>
+	frappe.boot = {{ boot | json }}
+	frappe.sys_defaults = frappe.boot.sysdefaults;
+	frappe.csrf_token = {{ csrf_token | json }};
+</script>
+{{ include_script('frappe-web.bundle.js') }}
+{% endblock %}
+
+{% block head_include %}
+<link rel="stylesheet" href="/assets/erp_lab/css/training_hub.css" />
+{% endblock %}
+
+{% block page_content %}
+<div class="erp-lab-training" id="erp-lab-training-root">
+	<p class="text-muted erp-lab-training__loading">{{ _("Loading…") }}</p>
+</div>
+{% endblock %}
+
+{% block script %}
+{{ super() }}
+<script type="application/json" id="erp-lab-training-boot">{{ boot_json | safe }}</script>
+<script src="/assets/erp_lab/js/training_hub.js"></script>
+{% endblock %}

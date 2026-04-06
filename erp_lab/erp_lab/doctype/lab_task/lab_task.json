@@ -1,0 +1,220 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:task_code",
+ "creation": "2026-04-04 00:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "task_code",
+  "title",
+  "column_break_header",
+  "lab_track",
+  "lab_scenario",
+  "task_type",
+  "difficulty",
+  "sequence",
+  "estimated_hours",
+  "erpnext_module",
+  "frappe_app",
+  "portal_status",
+  "skills_covered",
+  "section_instructions",
+  "instructions",
+  "acceptance_criteria",
+  "reference_links",
+  "section_deep_reading",
+  "lab_resources",
+  "section_verifier_targets",
+  "verifier_expect_doctype",
+  "verifier_expect_page",
+  "verifier_dotted_path",
+  "section_prereq",
+  "prerequisites"
+ ],
+ "fields": [
+  {
+   "fieldname": "task_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Task Code",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "column_break_header",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "lab_track",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Lab Track",
+   "options": "Lab Track",
+   "reqd": 1
+  },
+  {
+   "fieldname": "lab_scenario",
+   "fieldtype": "Link",
+   "label": "Lab Scenario",
+   "options": "Lab Scenario"
+  },
+  {
+   "fieldname": "task_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Task type",
+   "options": "DocType Design\nServer Script\nClient Script\nReport\nDesk Page\nServer API\nJinja / Print Format\nERPNext Module\nMixed",
+   "reqd": 1
+  },
+  {
+   "fieldname": "difficulty",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Difficulty",
+   "options": "Beginner\nIntermediate\nAdvanced"
+  },
+  {
+   "default": "0",
+   "fieldname": "sequence",
+   "fieldtype": "Int",
+   "label": "Sequence"
+  },
+  {
+   "fieldname": "estimated_hours",
+   "fieldtype": "Float",
+   "label": "Estimated hours"
+  },
+  {
+   "fieldname": "erpnext_module",
+   "fieldtype": "Select",
+   "label": "ERPNext module focus",
+   "options": "\nCore Frappe\nStock\nAccounts\nBuying\nSelling\nManufacturing\nProjects\nHR\nCRM\nAssets\nSubcontracting\nQuality\nSupport\nMixed"
+  },
+  {
+   "description": "Optional Frappe app key when the lab targets HRMS, CRM, etc. (e.g. hrms, crm).",
+   "fieldname": "frappe_app",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Frappe app"
+  },
+  {
+   "default": "Published",
+   "description": "Draft tasks are hidden from the Training Hub portal for trainees; authors still see them in Desk.",
+   "fieldname": "portal_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Portal status",
+   "options": "Published\nDraft"
+  },
+  {
+   "description": "e.g. Python, Client JS, Jinja \u2014 free text for curriculum tagging.",
+   "fieldname": "skills_covered",
+   "fieldtype": "Small Text",
+   "label": "Skills covered"
+  },
+  {
+   "fieldname": "section_instructions",
+   "fieldtype": "Section Break",
+   "label": "Instructions"
+  },
+  {
+   "fieldname": "instructions",
+   "fieldtype": "Long Text",
+   "label": "Instructions (Markdown)"
+  },
+  {
+   "fieldname": "acceptance_criteria",
+   "fieldtype": "Long Text",
+   "label": "Acceptance criteria"
+  },
+  {
+   "fieldname": "reference_links",
+   "fieldtype": "Small Text",
+   "label": "Reference links (docs, PR, branch)"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_deep_reading",
+   "fieldtype": "Section Break",
+   "label": "Docs, video & references"
+  },
+  {
+   "description": "Curated resources: framework / ERPNext docs, videos (YouTube, Loom, etc.), repos, wikis. Use Kind = Video and paste the watch URL.",
+   "fieldname": "lab_resources",
+   "fieldtype": "Table",
+   "label": "Structured resources",
+   "options": "Lab Resource Line"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_verifier_targets",
+   "fieldtype": "Section Break",
+   "label": "Verifier targets (optional)"
+  },
+  {
+   "description": "Exact custom DocType name the trainee must create; used by artefact verifiers. Must not be a core ERPNext/Frappe DocType.",
+   "fieldname": "verifier_expect_doctype",
+   "fieldtype": "Data",
+   "label": "Expected custom DocType name"
+  },
+  {
+   "description": "Desk Page name (route id) the trainee must create; page must be non-standard (custom).",
+   "fieldname": "verifier_expect_page",
+   "fieldtype": "Data",
+   "label": "Expected Desk Page name"
+  },
+  {
+   "description": "Python callable: erp_lab.verifiers.* \u2014 must return dict with keys passed (bool), message (str).",
+   "fieldname": "verifier_dotted_path",
+   "fieldtype": "Data",
+   "label": "Verifier dotted path"
+  },
+  {
+   "fieldname": "section_prereq",
+   "fieldtype": "Section Break",
+   "label": "Prerequisites"
+  },
+  {
+   "fieldname": "prerequisites",
+   "fieldtype": "Table",
+   "label": "Prerequisites",
+   "options": "Lab Prerequisite Line"
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Title",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-05 22:17:22.138904",
+ "modified_by": "Administrator",
+ "module": "Erp Lab",
+ "name": "Lab Task",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "name",
+ "sort_order": "ASC",
+ "states": [],
+ "track_changes": 1
+}

@@ -8,18 +8,18 @@ app_license = "mit"
 # Apps
 # ------------------
 
-# required_apps = []
+# Lab scenarios and checkers assume ERPNext APIs and DocTypes exist on the site.
+required_apps = ["erpnext"]
 
-# Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "erp_lab",
-# 		"logo": "/assets/erp_lab/logo.png",
-# 		"title": "Erp Lab",
-# 		"route": "/erp_lab",
-# 		"has_permission": "erp_lab.api.permission.has_app_permission"
-# 	}
-# ]
+add_to_apps_screen = [
+	{
+		"name": "erp_lab",
+		"logo": "/assets/frappe/images/frappe-framework-logo.svg",
+		"title": "ERP Lab",
+		"route": "/training",
+		"has_permission": "erp_lab.utils.check_training_app_permission",
+	}
+]
 
 # Includes in <head>
 # ------------------
@@ -43,8 +43,15 @@ app_license = "mit"
 # page_js = {"page" : "public/js/file.js"}
 
 # include js in doctype views
-# doctype_js = {"doctype" : "public/js/doctype.js"}
-# doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
+doctype_js = {
+	"Lab Submission": "public/js/lab_submission.js",
+	"Lab Task": "public/js/lab_task.js",
+	"Lab Track": "public/js/lab_curriculum_readonly.js",
+	"Lab Scenario": "public/js/lab_curriculum_readonly.js",
+}
+doctype_list_js = {
+	"Lab Task": "public/js/lab_task_list.js",
+}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
 
@@ -83,7 +90,7 @@ app_license = "mit"
 # ------------
 
 # before_install = "erp_lab.install.before_install"
-# after_install = "erp_lab.install.after_install"
+after_install = "erp_lab.setup.after_install.run_after_install"
 
 # Uninstallation
 # ------------
@@ -120,10 +127,14 @@ app_license = "mit"
 # permission_query_conditions = {
 # 	"Event": "frappe.desk.doctype.event.event.get_permission_query_conditions",
 # }
-#
-# has_permission = {
-# 	"Event": "frappe.desk.doctype.event.event.has_permission",
-# }
+
+has_permission = {
+	"Lab Track": "erp_lab.permissions.curriculum_has_permission",
+	"Lab Scenario": "erp_lab.permissions.curriculum_has_permission",
+	"Lab Task": "erp_lab.permissions.curriculum_has_permission",
+	"Lab Prerequisite Line": "erp_lab.permissions.curriculum_has_permission",
+	"Lab Resource Line": "erp_lab.permissions.curriculum_has_permission",
+}
 
 # DocType Class
 # ---------------
@@ -137,13 +148,15 @@ app_license = "mit"
 # ---------------
 # Hook on document methods and events
 
-# doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
-# }
+doc_events = {
+	"Lab Submission": {
+		"on_update": "erp_lab.submission_notifications.on_lab_submission_update",
+	},
+	"Lab Track": {"on_update": "erp_lab.search.reindex.on_lab_track_update"},
+	"Lab Scenario": {"on_update": "erp_lab.search.reindex.on_lab_scenario_update"},
+}
+
+sqlite_search = ["erp_lab.search.lab_sqlite_search.LabSQLiteSearch"]
 
 # Scheduled Tasks
 # ---------------
@@ -246,4 +259,13 @@ app_license = "mit"
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
+
+# After migrate: role, permissions, workspace, demo content
+after_migrate = ["erp_lab.setup.after_install.run_after_migrate"]
+
+# Map friendly URL to www/training_lesson.html (+ .py context)
+website_route_rules = [
+	{"from_route": "/training/task/<task_code>", "to_route": "training_lesson"},
+	{"from_route": "/training/track/<track_code>", "to_route": "training_track"},
+]
 

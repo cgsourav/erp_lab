@@ -1,0 +1,31 @@
+{
+ "add_total_row": 0,
+ "creation": "2026-04-06 12:00:00.000000",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "idx": 0,
+ "is_standard": "Yes",
+ "json": "{}",
+ "modified": "2026-04-06 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Erp Lab",
+ "name": "Lab Learners At Risk",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "query": "",
+ "ref_doctype": "Lab Submission",
+ "report_name": "Lab Learners At Risk",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "Lab Author"
+  },
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Lab Admin"
+  }
+ ]
+}
